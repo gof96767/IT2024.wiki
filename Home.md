@@ -1,1 +1,2 @@
 Лабораторные работы по ИП
+https://gof96767.github.io/IT2024/lab1/aboutme.html
